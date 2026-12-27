@@ -3,479 +3,279 @@
 
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width">
-  <title>Jett Kiker Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Jett Kiker | Document technology, code, and games</title>
+  <meta name="description" content="Portfolio of Jett Kiker, Document Layout Specialist at Lanvera with a computer science degree. Skills, projects, career, and a small game to play.">
+  <meta property="og:title" content="Jett Kiker | Document technology, code, and games">
+  <meta property="og:description" content="Portfolio of Jett Kiker, Document Layout Specialist at Lanvera with a computer science degree. Skills, projects, career, and a small game to play.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jettwk.github.io/WebsitePortfolio/">
+  <meta property="og:image" content="https://jettwk.github.io/WebsitePortfolio/imgs/web/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#06302f">
   <link rel="icon" type="image/x-icon" href="imgs/favicon.ico">
-  <link href="style.css" rel="stylesheet" type="text/css" />
-  <link
-    rel="apple-touch-icon"
-    sizes="180x180"
-    href="assets/icons/apple-touch-icon.png"
-  />
-  <link
-    rel="icon"
-    type="image/png"
-    sizes="32x32"
-    href="assets/icons/favicon-32x32.png"
-  />
-  <link
-    rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
-  />
+  <link rel="preload" href="fonts/dela-gothic-one.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+  <a class="skip" href="#main">Skip to content</a>
 
+  <!-- Nav bar -->
+  <header class="nav">
+    <a class="nav-name" href="index.html">Jett Kiker</a>
+    <button class="burger" id="burger-menu" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <nav id="nav-links" aria-label="Main">
+      <a href="index.html#about">About</a>
+      <a href="index.html#skills">Skills</a>
+      <a href="index.html#projects">Projects</a>
+      <a href="career.html">Career</a>
+      <a href="certs.html">Certificates</a>
+      <a class="nav-cta" href="index.html#contact">Contact</a>
+    </nav>
+  </header>
 
-  <!-- Nav Bar -->
-  <nav>
-    <div class="nav-content-container">
-      <a href="index.html"><h1>Jett Kiker</h1></a>
-      <div class="vl"></div>
-      <a href="career.html"><h1>Career</h1></a>
-    </div>
-    <ul class="navigation">
-      <li><a href="#about" class="nav-link">About</a></li>
-      <li><a href="#skills" class="nav-link">Skills</a></li>
-      <li><a href="#projects" class="nav-link">Projects</a></li>
-      <li><a href="#contact" class="nav-link">Contact</a></li>
-    </ul>
-    <button class="burger-menu" id="burger-menu">
-      <ion-icon class="bars" name="menu-outline"></ion-icon>
-    </button>
-  </nav>
+  <main id="main">
 
-  <!-- Typing Animation -->
-  <div class="typing-animation">
-    <h1>I am <span id="typing"></span></h1>
-  </div>
-
-  <!-- HERO -->
-  <section class="hero" id="about">
-    <img 
-      src="imgs/Jett_Headshot.png"
-      alt="hero"
-      loading="lazy"
-      class="hero-img"
-      />
-    <div class="bio animate__animated animate__shakeX">
-      <!-- ABOUT ME -->
-      <h2 class="bio-title">About Me</h2> 
-      <p class="bio-text">&#8195;As a  <strong>Software Engineer</strong> at <strong>Tinker Air Force Base</strong> I am committed to continuously expanding my professional & technical horizons. I hold a <strong>Bachelor of Science in Computer Science</strong> and a <strong>minor in Mathematics</strong> from <strong>Texas Tech University</strong>, which I earned in <i>May 2024</i>.</p>
-      <p class="bio-text">&#8195;My love for problem-solving and innovation drives me in the tech world, along with my interest in video game development and design. I am passionate about creating solutions to real-world problems and pushing the boundaries of technology.</p>
-      <p class="bio-text">&#8195;Please feel free to explore my portfolio to see my projects and get a sense of my work. <em>If you have any questions or would like to discuss potential opportunities, please don't hesitate to get in touch!</em></p>
-  </section>
-
-  <section class="more-about">
-    <h2>More About Me</h2>
-    <p>&#8195;I now reside in Moore, Oklahoma; but I previously lived in Lubbock, Texas. I have a cat named <span class="loaf-hover">Loaf<img src="imgs/Loaf.jpg" alt="Loaf" class="loaf-img"></span>, another named <span class="loaf-hover">Charlie<img src="imgs/Charlie.jpeg" alt="Charlie" class="loaf-img"></span>, and a dog named <span class="loaf-hover">Cookie<img src="imgs/Cookie.jpeg" alt="Cookie" class="loaf-img"></span>. You may now be thinking, 'That is a lot of pets!', well thankfully I have an amazing partner, <span class="loaf-hover">Makiah<img src="imgs/Makiah.jpeg" alt="Makiah" class="loaf-img"></span>, who helps me care for all of them.</p>
-    <p>&#8195;I have always been passionate about video games, both as a player and as a creator. I grew up playing games like Super Mario, Skyrim, and Last of Us. I was amazed and captivated by the immersive worlds and stories they offered to my (sometimes) monotonous life. This fascination gave me an urge to understand how high quality and immersive video games were made, and what kind of skills and tools were involved in their process of making. That curiosity and passion led me to pursue a degree in computer science at Texas Tech University, where I excelled in both academic and extracurricular activities. During my studies, I developed a strong foundation in programming languages, data structures, algorithms, and software engineering. I also participated in several hackathons and student-led computer science clubs, where I collaborated with other students to create innovative solutions for real-world challenges.</p> 
-    <p>&#8195;I aim to be a software engineer who can design, develop, and deploy cutting-edge applications & software solutions that address real-world problems. I am particularly interested in working on projects that involve artificial intelligence, machine learning, and quantum computing, as I believe these will be crucial to the future of technology. I am also very open to any video game developer positions, an industry of entertainment in which I believe I can make an impact with my skills and creativity. I have thus far created and contributed to two games, one in Godot & the other in Unreal engine. I am always eager to learn new things and improve my craft, and I welcome any feedback, suggestions, or questions!</p>
-  </section>
-
-
-
-
-
-<!-- Skills -->
-  <section class="skills" id="skills">
-    <h2 class="skill-header">My Top Skills</h2>
-    <div class="skills-wrapper">
-      <!-- Mobile -->
-      <p class="skill-mobile"><em>HTML, CSS, JavaScript, Python, C++, Java, C, Figma, Unreal Engine, Godot, TensorFlow, SQL, Bash</em></p>
-      <!-- Skill card 1 -->
-        <div class="skill-card">
-          <div class="skill-card-inner">
-            <div class="skill-card-front">
-              <img
-                src="imgs/html.jpg"
-                alt=""
-                loading="lazy"
-                class="icon icon-card"
-              />
-            </div>
-            <div class="skill-card-back">
-                  <p class="icon icon-card">I have used HTML and honed this skill not only on this website, but a multitude of other websites I have had the privelege of developing.</p>
-            </div>
-          </div>
-        </div>
-      <!-- Skill card 2 -->
-        <div class="skill-card">
-          <div class="skill-card-inner">
-            <div class="skill-card-front">
-              <img
-                src="imgs/CSS-Logo.png"
-                alt="CSS Icon"
-                loading="lazy"
-                class="icon icon-card"
-              />
-            </div>
-            <div class="skill-card-back">
-              <p class="icon icon-card">I have honed my skills in CSS on multiple websites, creating visually appealing and responsive web pages, and ensuring cross-platform functionality and compatibility with different browsers.</p>
-            </div>
-          </div>
-        </div>
-      <!-- Skill card 3 -->
-          <div class="skill-card">
-            <div class="skill-card-inner">
-              <div class="skill-card-front">
-                <img src="imgs/cpp.png" alt="" loading="lazy" class="icon icon-card" />
-              </div>
-              <div class="skill-card-back">
-                <p class="icon icon-card"> I learned C++ during my fundamental programming courses, and I have honed my skills by writing efficient and optimized code for various projects and a game. I am confident in my ability to write clean, maintainable, and scalable code using C++.</p>
-              </div>
-            </div>
-          </div>
-          <!-- Skill card 4 -->
-          <div class="skill-card">
-            <div class="skill-card-inner">
-              <div class="skill-card-front">
-                <img src="imgs/py.jpg" alt="" loading="lazy" class="icon icon-card" />
-              </div>
-              <div class="skill-card-back">
-                <p class="icon icon-card">I am proficient in Python, having taken on the 100 Days of Python challenge on Replit and used Python in several projects. I have honed my skills in Python by writing efficient and optimized code for various projects.</p>
-              </div>
-            </div>
-          </div>
-          <!-- Skill card 5 -->
-          <div class="skill-card">
-            <div class="skill-card-inner">
-              <div class="skill-card-front">
-                <img src="imgs/js.jpg" alt="" loading="lazy" class="icon icon-card" />
-              </div>
-              <div class="skill-card-back">
-                <p class="icon icon-card">I am proficient in JavaScript, having built upon my fluency and fundamentals of JavaScript while developing various websites, including this portfolio.</p>
-              </div>
-            </div>
-          </div>
-          <!-- Skill card 6 -->
-          <div class="skill-card">
-            <div class="skill-card-inner">
-              <div class="skill-card-front">
-                <img src="imgs/Java-Logo.png" alt="" loading="lazy" class="icon icon-card" />
-              </div>
-              <div class="skill-card-back">
-                <p class="icon icon-card">I am proficient in Java, having learned it while taking object-oriented programming at Texas Tech University, where I excelled in the course subject. During the course, I used the Eclipse IDE to write and run Java code.</p>
-              </div>
-            </div>
-          </div>
-          <!-- Skill card 7 -->
-          <div class="skill-card">
-            <div class="skill-card-inner">
-              <div class="skill-card-front">
-                <img src="imgs/unreal.jpg" alt="" loading="lazy" class="icon icon-card" />
-              </div>
-              <div class="skill-card-back">
-                <p class="icon icon-card">I created a FPS that mimicked Call of Duty: Zombies gameplay in Unreal Engine in a Game Design class. This project enhanced my interest and understanding of game development, C++, and node based programming. </p>
-              </div>
-            </div>
-          </div>
-          <!-- Skill card 8 -->
-          <div class="skill-card">
-            <div class="skill-card-inner">
-              <div class="skill-card-front">
-                <img src="imgs/c.png" alt="" loading="lazy" class="icon icon-card" />
-              </div>
-              <div class="skill-card-back">
-                <p class="icon icon-card">I used C in courses like Data Structures and Concepts of Programming Languages. </p>
-              </div>
-            </div>
-          </div>
-          <!-- Skill card 9 -->
-          <div class="skill-card">
-            <div class="skill-card-inner">
-              <div class="skill-card-front">
-                <img src="imgs/godot-logo.png" alt="" loading="lazy" class="icon icon-card" />
-              </div>
-              <div class="skill-card-back">
-                <p class="icon icon-card">I built Timed Thief in the Godot Engine, during a 24 hour Hackathon. I had no prior experience in the language before this event, however I plan on expanding my knowledge on the engine in the near future!</p>
-              </div>
-            </div>
-          </div>
-          <!-- Skill card 10 -->
-          <div class="skill-card">
-            <div class="skill-card-inner">
-              <div class="skill-card-front">
-                <img src="imgs/bash-logo.png" alt="" loading="lazy" class="icon icon-card" />
-              </div>
-              <div class="skill-card-back">
-                <p class="icon icon-card">I learned Bash in my Operating Systems course. I have continued to hone my knowledge of Bash since.</p>
-              </div>
-            </div>
-          </div>
-          <!-- Skill card 11 -->
-          <div class="skill-card">
-            <div class="skill-card-inner">
-              <div class="skill-card-front">
-                <img src="imgs/tf_logo.png" alt="" loading="lazy" class="icon icon-card" />
-              </div>
-              <div class="skill-card-back">
-                <p class="icon icon-card">I have learned the Python TensorFlow library in a Deep Learning course offered at TTU, where I worked with two groups during the semester to make simple neural network models.</p>
-              </div>
-            </div>
-          </div>
-          <!-- Skill card 12 -->
-          <div class="skill-card">
-            <div class="skill-card-inner">
-              <div class="skill-card-front">
-                <img src="imgs/figma-logo.png" alt="" loading="lazy" class="icon icon-card" />
-              </div>
-              <div class="skill-card-back">
-                <p class="icon icon-card">I was a member of the Google Student Developer Club where a UI/UX Figma workshop was offered. I hope to recieve my Google certification for UI/UX in the near future.</p>
-              </div>
-            </div>
-          </div>
-          <!-- Skill card 13 -->
-          <div class="skill-card">
-            <div class="skill-card-inner">
-              <div class="skill-card-front">
-                <img src="imgs/NodeJS.png" alt="" loading="lazy" class="icon icon-card" />
-              </div>
-              <div class="skill-card-back">
-                <p class="icon icon-card">I used Node.js and minify-css to reduce CSS file size, improving load times and enhancing the overall user experience for this website.</p>
-              </div>
-            </div>
-          </div>
-          <!-- Skill card 14 -->
-          <div class="skill-card">
-            <div class="skill-card-inner">
-              <div class="skill-card-front">
-                <img src="imgs/sql.png" alt="" loading="lazy" class="icon icon-card" />
-              </div>
-              <div class="skill-card-back">
-                <p class="icon icon-card">In my databases class, I used SQL to design and manage a hospital database, efficiently organizing and querying patient information for improved data retrieval and management.</p>
-              </div>
-            </div>
-          </div>
-          <!-- Skill card 15 -->
-          <div class="skill-card">
-            <div class="skill-card-inner">
-              <div class="skill-card-front">
-                <img src="imgs/jira.png" alt="" loading="lazy" class="icon icon-card" />
-              </div>
-              <div class="skill-card-back">
-                <p class="icon icon-card">At my current role as a software engineer in the 558 SWES, I've gained hands-on experience with Jira to manage tasks, track progress, and streamline team collaboration.</p>
-              </div>
-            </div>
-          </div>
-      </section>
-
-  <section class="cert-btn">
-    <button class="button" id="certifications-btn">
-        <span class="title"> Certifications </span>
-        <div class="padding-left hide">
-          <div class="padding-left-line">
-            <span class="padding-left-text">Left Padding</span>
-          </div>
-        </div>
-        <div class="padding-right hide">
-          <div class="padding-right-line">
-            <span class="padding-right-text">Right Padding</span>
-          </div>
-        </div>
-        <div class="background hide">
-          <span class="background-text">Background</span>
-        </div>
-        <div class="border hide">
-          <span class="border-text">Border Radius</span>
-        </div>
-      </button>
-  </section>
-
-
-
-
-  <!-- Projects -->
-  <section class="projects" id="projects">
-    <h2 class="projects-title">Some of my Recent Projects</h2>
-    <div class="projects-container">
-      <div class="project-container project-card">
-        <img src="imgs/timedThief.png"
-          alt="TimedThief"
-          loading="lazy"
-          class="project-pic"
-          />
-        <h3 class="project-title">Timed Thief</h3>
-        <p class="project-details"> My collegue <a href="https://dcookportfolio.replit.app/" target="_blank" class="project-link">Dylan Cook</a> and I created this game in Godot Engine during a 24 hour hackathon. It is a 2D platformer where you play as a thief employed by a wizard to steal valuable artifacts before time runs out. You can download it now and play it <a href="https://dcook6302.itch.io/timed-thief" target="_blank" class="project-link">here.</a></p>
+    <!-- Hero: the canvas is drawn by game.js -->
+    <section class="hero" id="top">
+      <svg class="planet" viewBox="0 0 600 600" aria-hidden="true">
+        <defs>
+          <linearGradient id="pg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb13d"/><stop offset=".55" stop-color="#ff6a3a"/><stop offset="1" stop-color="#d9371c"/></linearGradient>
+          <clipPath id="pc"><circle cx="300" cy="300" r="200"/></clipPath>
+        </defs>
+        <ellipse cx="300" cy="300" rx="286" ry="62" transform="rotate(-18 300 300)" fill="none" stroke="#e9b765" stroke-width="16"/>
+        <circle cx="300" cy="300" r="200" fill="url(#pg)"/>
+        <g clip-path="url(#pc)">
+          <path d="M60 210c120 40 240-40 460 10v34c-200-44-330 40-460-4zM80 330c150 34 260-30 440 0v52c-170-34-300 34-440-4z" fill="#c9341a" opacity=".45"/>
+          <path d="M60 160c120 20 220-20 480 0v18c-240-20-330 18-480 2z" fill="#ffd27a" opacity=".6"/>
+          <path d="M500 100a260 260 0 0 1-340 400l40 60 360-60z" fill="#8e1f12" opacity=".4"/>
+        </g>
+        <path d="M14 300a286 62 0 0 0 572 0" transform="rotate(-18 300 300)" fill="none" stroke="#ffe2a0" stroke-width="16"/>
+      </svg>
+      <div class="hero-copy">
+        <h1 aria-label="Jett Kiker"><span aria-hidden="true">Jett</span> <span aria-hidden="true">Kiker</span></h1>
+        <p class="role">I am <span id="typing">a document layout specialist.</span></p>
+        <p class="hero-sub">I script and build client documents at Lanvera for 700+ financial institutions. I have a computer science degree and a lifelong love of games.</p>
+        <p class="actions"><a class="btn" href="career.html">See my career</a> <a class="btn ghost" href="career/Jett_Kiker_Resume_Web.pdf">Open my resume</a></p>
       </div>
-      <div class="project-container project-card">
-        <img src="imgs/LPS.png"
-          alt="LPS"
-          loading="lazy"
-          class="project-pic"
-          />
-        <h3 class="project-title">Lottery Purchase System</h3>
-        <p class="project-details"> This was a project that <a href="https://dcookportfolio.replit.app/" target="_blank" class="project-link">Dylan Cook</a> and I developed over the course of a semester. The objective was to make a hypothetically functional lottery purchase system for the Texas Lottery Commission. You can check it out <a href="https://replit.com/@j3ttkik3r/Lottery-Purchase-System" target="_blank" class="project-link">here</a>.</p>
-    </div>
-      <div class="project-container project-card">
-        <img src="imgs/KD.jpeg"
-          alt="Dreamz"
-          loading="lazy"
-          class="project-pic"
-          />
-        <h3 class="project-title">Kiah's Doggies</h3>
-        <p class="project-details">This is an in progress project that I am working on in collaboration with my girlfriend, Makiah. We are working on a website that will allow users to book, view, and review her pet sitting services. You should be able to view it soon, stay tuned!</p>
+      <canvas id="game" aria-label="A small running game: an astronaut and a cat jump over cacti and collect pages"></canvas>
+      <div class="hud">
+        <button class="btn play" id="play" hidden>Play the game</button>
+        <p id="score" aria-live="polite"></p>
       </div>
-  </section>
+    </section>
 
+    <!-- About -->
+    <section class="about band" id="about">
+      <div class="wrap about-grid">
+        <div class="helmet"><div class="visor"><img src="imgs/web/jett.webp" width="900" height="832" alt="Jett Kiker in glasses, a navy jacket, and a striped tie"></div></div>
+        <div>
+          <h2>Documents by day, games by heart</h2>
+          <p class="lead">I am a <strong>Document Layout Specialist</strong> at <strong>Lanvera</strong>, where I build client communication documents and help convert legacy workflows and templates for LV3, the company's client web app.</p>
+          <p>Before that, I was a civilian <strong>Software Engineer</strong> for the <strong>United States Air Force</strong>, on a team that worked primarily in C. I hold a <strong>Bachelor of Science in Computer Science</strong> with a <strong>minor in Mathematics</strong> from <strong>Texas Tech University</strong>, which I earned in May 2024.</p>
+          <p>I grew up on Super Mario, Skyrim, and The Last of Us, and wanting to know how worlds like those get made is what led me to computer science. I have worked on two games so far, one in Godot and one in Unreal Engine.</p>
+          <p>I want to keep growing in technical roles that combine document automation, scripting, and hands-on problem solving. Working in the game industry is a real goal of mine too, and I would love to hear from studios.</p>
+        </div>
+      </div>
+    </section>
 
+    <!-- Skills -->
+    <section class="skills band" id="skills">
+      <svg class="ridge" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 C120 8 220 64 380 34 S640 6 800 38 1060 66 1200 28 1360 22 1440 40 V81 H0Z" fill="#06302f"/></svg>
+      <div class="wrap skills-grid">
+        <div class="skill-panel">
+          <h2>My top skills</h2>
+          <div class="readout" id="readout" aria-live="polite" hidden>
+            <h3></h3>
+            <p></p>
+          </div>
+          <p class="hint" hidden>Pick a patch to see how I have used it.</p>
+        </div>
+        <div class="patches">
+        <div class="patch-group work">
+          <h3>What I use at work</h3>
+          <ul>
+            <li>
+              <button class="patch" data-title="Quadient Inspire &amp; Designer" aria-pressed="true"><i><b aria-hidden="true">Quadient</b></i><span>Quadient</span></button>
+              <p>I use Quadient Inspire and Designer at Lanvera to script, build, and maintain client communication documents for 700+ financial institutions.</p>
+            </li>
+            <li>
+              <button class="patch" data-title="Adobe Creative Suite" aria-pressed="false"><i><b aria-hidden="true">Adobe</b></i><span>Adobe</span></button>
+              <p>I create and modify client-facing images and layouts in Adobe Creative Suite at Lanvera.</p>
+            </li>
+          </ul>
+        </div>
+        <div class="patch-group web">
+          <h3>Scripting and web</h3>
+          <ul>
+            <li>
+              <button class="patch" data-title="Python" aria-pressed="false"><i><img src="imgs/web/skill-python.webp" alt="" loading="lazy"></i><span>Python</span></button>
+              <p>I took on the 100 Days of Python challenge on Replit, and have used Python in several projects since.</p>
+            </li>
+            <li>
+              <button class="patch" data-title="JavaScript" aria-pressed="false"><i><img src="imgs/web/skill-js.webp" alt="" loading="lazy"></i><span>JavaScript</span></button>
+              <p>I built up my JavaScript fundamentals by developing websites, including this portfolio.</p>
+            </li>
+            <li>
+              <button class="patch" data-title="HTML" aria-pressed="false"><i><img src="imgs/web/skill-html.webp" alt="" loading="lazy"></i><span>HTML</span></button>
+              <p>I have honed my HTML on this website and on the other websites I have had the privilege of developing.</p>
+            </li>
+            <li>
+              <button class="patch" data-title="CSS" aria-pressed="false"><i><img src="imgs/web/skill-css.webp" alt="" loading="lazy"></i><span>CSS</span></button>
+              <p>I have styled multiple websites with CSS, building responsive pages that hold up across platforms and browsers.</p>
+            </li>
+          </ul>
+        </div>
+        <div class="patch-group tools">
+          <h3>Tools</h3>
+          <ul>
+            <li>
+              <button class="patch" data-title="Figma" aria-pressed="false"><i><img src="imgs/web/skill-figma.webp" alt="" loading="lazy"></i><span>Figma</span></button>
+              <p>I earned a UI/UX certification through the Figma workshops run by Google Developer Student Clubs at Texas Tech University.</p>
+            </li>
+            <li>
+              <button class="patch" data-title="Git" aria-pressed="false"><i><img src="imgs/web/skill-git.webp" alt="" loading="lazy"></i><span>Git</span></button>
+              <p>I used Git for version control on my Air Force software team, and it holds the code for this site.</p>
+            </li>
+            <li>
+              <button class="patch" data-title="Jira" aria-pressed="false"><i><img src="imgs/web/skill-jira.webp" alt="" loading="lazy"></i><span>Jira</span></button>
+              <p>As a civilian software engineer for the United States Air Force, I used Jira to manage tasks, track progress, and streamline team collaboration.</p>
+            </li>
+            <li>
+              <button class="patch" data-title="Node.js" aria-pressed="false"><i><img src="imgs/web/skill-node.webp" alt="" loading="lazy"></i><span>Node.js</span></button>
+              <p>I used Node.js tooling to minify the CSS on this website and cut its file size.</p>
+            </li>
+          </ul>
+        </div>
+        <div class="patch-group class">
+          <h3>Learned in class and by making games</h3>
+          <ul>
+            <li>
+              <button class="patch" data-title="Godot" aria-pressed="false"><i><img src="imgs/web/skill-godot.webp" alt="" loading="lazy"></i><span>Godot</span></button>
+              <p>I built Timed Thief in the Godot Engine during a 24-hour hackathon. I had no prior experience with the engine before the event, and I plan on expanding my knowledge of it.</p>
+            </li>
+            <li>
+              <button class="patch" data-title="Unreal Engine" aria-pressed="false"><i><img src="imgs/web/skill-unreal.webp" alt="" loading="lazy"></i><span>Unreal</span></button>
+              <p>I created an FPS that mimicked Call of Duty: Zombies gameplay in a Game Design class. It grew my interest in game development, C++, and node-based programming.</p>
+            </li>
+            <li>
+              <button class="patch" data-title="C++" aria-pressed="false"><i><img src="imgs/web/skill-cpp.webp" alt="" loading="lazy"></i><span>C++</span></button>
+              <p>I learned C++ in my core programming courses and used it to build a game in Unreal Engine.</p>
+            </li>
+            <li>
+              <button class="patch" data-title="C" aria-pressed="false"><i><img src="imgs/web/skill-c.webp" alt="" loading="lazy"></i><span>C</span></button>
+              <p>I used C in courses like Data Structures and Concepts of Programming Languages, and my Air Force team worked primarily in C.</p>
+            </li>
+            <li>
+              <button class="patch" data-title="Java" aria-pressed="false"><i><img src="imgs/web/skill-java.webp" alt="" loading="lazy"></i><span>Java</span></button>
+              <p>I learned Java in an object-oriented programming course at Texas Tech University, using the Eclipse IDE.</p>
+            </li>
+            <li>
+              <button class="patch" data-title="SQL" aria-pressed="false"><i><img src="imgs/web/skill-sql.webp" alt="" loading="lazy"></i><span>SQL</span></button>
+              <p>In my databases class, I used SQL to design and manage a hospital database, organizing and querying patient information.</p>
+            </li>
+            <li>
+              <button class="patch" data-title="Bash" aria-pressed="false"><i><img src="imgs/web/skill-bash.webp" alt="" loading="lazy"></i><span>Bash</span></button>
+              <p>I learned Bash in my Operating Systems course and have kept building on it since.</p>
+            </li>
+            <li>
+              <button class="patch" data-title="TensorFlow" aria-pressed="false"><i><img src="imgs/web/skill-tensorflow.webp" alt="" loading="lazy"></i><span>TensorFlow</span></button>
+              <p>I learned the TensorFlow library for Python in a Deep Learning course at Texas Tech, where I worked with two groups to make simple neural network models.</p>
+            </li>
+          </ul>
+        </div>
+        </div>
+      </div>
+    </section>
 
-  <!-- Contact Form --> 
-  <section class="contact" id="contact">
-    <h2>Get In Touch With Me</h2>
-    <div class="contact-form-container">
-      <div class="contact-form">
+    <!-- Projects -->
+    <section class="projects band" id="projects">
+      <svg class="ridge" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 26 C160 62 300 10 470 40 S760 62 930 24 1240 20 1440 48 V81 H0Z" fill="#ffc531"/></svg>
+      <div class="wrap">
+        <h2>Projects</h2>
+        <article class="feature">
+          <div class="tv"><div class="screen"><img src="imgs/web/timed-thief.webp" width="989" height="727" loading="lazy" alt="Timed Thief title art: glowing pixel lettering on a dungeon wall"></div><div class="knobs" aria-hidden="true"><i></i><i></i><s></s></div></div>
+          <div>
+            <h3>Timed Thief</h3>
+            <p class="lead">You are a thief employed by a wizard, stealing valuable artifacts before time runs out.</p>
+            <p>A 2D platformer made in a 24-hour hackathon with my colleague <a href="https://dcookportfolio.replit.app/">Dylan Cook</a> and a small team. None of us had used the Godot Engine before that day.</p>
+            <ul class="tags"><li>Godot Engine</li><li>24-hour hackathon</li><li>Free Windows download</li></ul>
+            <p><a class="btn dark" href="https://dylan-33.itch.io/timed-thief">Get it on itch.io</a></p>
+          </div>
+        </article>
+        <article class="feature second">
+          <div>
+            <h3>Lottery Purchase System</h3>
+            <p><a href="https://dcookportfolio.replit.app/">Dylan Cook</a> and I developed this over a semester for a software engineering course. The objective was a working ticket-purchase system for a hypothetical client, the Texas Lottery Commission.</p>
+            <p>The dashboard leads to ticket browsing, account information, past winning numbers, the cart, and order history.</p>
+            <p><a class="btn dark" href="https://replit.com/@j3ttkik3r/Lottery-Purchase-System">See it on Replit</a></p>
+          </div>
+          <div class="window"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="imgs/web/lottery.webp" width="1200" height="690" loading="lazy" alt="Home dashboard of the Lottery Purchase System"></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Crew -->
+    <section class="crew band">
+      <svg class="ridge" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 C120 8 220 64 380 34 S640 6 800 38 1060 66 1200 28 1360 22 1440 40 V81 H0Z" fill="#0f7f74"/></svg>
+      <div class="wrap">
+        <h2>Meet the crew</h2>
+        <p class="lead">I live in Lewisville, Texas, and previously lived in Moore, Oklahoma, and Lubbock, Texas. Two cats and a dog is a lot of pets, but thankfully I have an amazing partner who helps me care for all of them.</p>
+        <ul class="cards">
+          <li><img src="imgs/web/makiah.webp" width="720" height="960" loading="lazy" alt="Makiah smiling behind a bowl of ramen"><b>Makiah</b><span>Amazing partner</span></li>
+          <li><img src="imgs/web/loaf.webp" width="720" height="543" loading="lazy" alt="Loaf, an orange and white cat, asleep against a keyboard"><b>Loaf</b><span>Cat, and star of the game up top</span></li>
+          <li><img src="imgs/web/charlie.webp" width="720" height="960" loading="lazy" alt="Charlie, a gray and white cat, being held up"><b>Charlie</b><span>Cat</span></li>
+          <li><img src="imgs/web/cookie.webp" width="720" height="960" loading="lazy" alt="Cookie, a brown brindle dog, lying on a bed"><b>Cookie</b><span>Dog</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Contact form -->
+    <section class="contact band" id="contact">
+      <svg class="ridge" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 26 C160 62 300 10 470 40 S760 62 930 24 1240 20 1440 48 V81 H0Z" fill="#06302f"/></svg>
+      <div class="wrap contact-grid">
+        <div>
+          <h2>Get in touch with me</h2>
+          <p class="lead">Have a question, or an opportunity you would like to discuss? Send a message and it will reach my inbox.</p>
+          <svg class="astro" viewBox="0 0 200 260" aria-hidden="true">
+        <rect x="42" y="96" width="116" height="104" rx="26" fill="#8fb9b4"/>
+        <path d="M70 190v44a14 14 0 0 0 28 0v-40zM102 194v40a14 14 0 0 0 28 0v-44z" fill="#dcebe7"/>
+        <path d="M66 226h34v14a12 12 0 0 1-12 12H66zM100 226h34v26h-22a12 12 0 0 1-12-12z" fill="#ff5a36"/>
+        <path d="M62 118 22 150a14 14 0 0 0 18 22l36-28z" fill="#dcebe7"/>
+        <path d="M138 118 176 82a14 14 0 0 1 20 20l-44 44z" fill="#f4fbf8"/>
+        <circle cx="26" cy="164" r="14" fill="#ff5a36"/><circle cx="188" cy="88" r="14" fill="#ff5a36"/>
+        <rect x="58" y="104" width="84" height="98" rx="26" fill="#f4fbf8"/>
+        <path d="M58 150v26a26 26 0 0 0 26 26h32c-30-4-50-22-58-52z" fill="#c3dcd6"/>
+        <rect x="78" y="142" width="44" height="30" rx="7" fill="#0b4a48"/>
+        <circle cx="90" cy="157" r="5" fill="#ffc531"/><circle cx="106" cy="157" r="5" fill="#ff5a36"/>
+        <circle cx="100" cy="62" r="56" fill="#f4fbf8"/>
+        <path d="M46 48a56 56 0 0 0 82 63C86 112 56 88 46 48z" fill="#c3dcd6"/>
+        <rect x="58" y="32" width="92" height="62" rx="31" fill="#0b4a48"/>
+        <path d="M64 62a27 27 0 0 1 27-26h26c-22 6-38 22-44 48a30 30 0 0 1-9-22z" fill="#2fb39c"/>
+        <circle cx="130" cy="50" r="6" fill="#f4fbf8"/>
+      </svg>
+        </div>
         <form action="https://formspree.io/f/mdoqopzl" method="POST">
-          <div class="form-control">
-            <label for="name">Name</label>
-            <input
-              type="text"
-              id="name"
-              name="sender-name"
-              placeholder="Enter Your Name"
-              class="input-field"
-              required
-            />
-          </div>
-          <div class="form-control">
-            <label for="email">Email</label>
-            <input
-              type="email"
-              id="email"
-              name="sender-email"
-              placeholder="Enter Your Email"
-              class="input-field"
-              required
-            />
-          </div>
-          <div class="form-control">
-            <label for="message">Message</label>
-            <textarea
-              id="message"
-              cols="60"
-              rows="10"
-              placeholder="Enter Your Message"
-              name="message"
-              class="input-field"
-              required
-            ></textarea>
-          </div>
-          <input
-            type="submit"
-            value="Submit"
-            id="submit-btn"
-            class="submit-btn"
-          />
+          <label for="name">Name</label>
+          <input type="text" id="name" name="sender-name" autocomplete="name" required>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="sender-email" autocomplete="email" required>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" required></textarea>
+          <button class="btn" type="submit" id="submit-btn">Send message</button>
         </form>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
-<!-- Socials -->
-  <section class="socials" id="socials">
-    <div class="social-links">
-      <!-- LinkedIn -->
-      <a href="https://www.linkedin.com/in/jett-kiker?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BoHb0oEoaQROwwjo%2B7q1Y8w%3D%3D">
-      <img src="imgs/linkedin.png" alt="LinkedIn" class="social-icon"/>
-      </a>
-      <!-- Replit -->
-      <a href="https://replit.com/@j3ttkik3r">
-        <img src="imgs/replit.png" alt="Replit" class="social-icon"/>
-      </a>
-      <!-- GitHub -->
-      <a href="https://github.com/jettwk">
-        <img src="imgs/git.png" alt="GitHub" class="social-icon"/>
-      </a>
-    </div>
-  </section>
-
-
-  <!-- Astronaut -->
-  <div class="box-of-star1">
-    <div class="star star-position1">0</div>
-    <div class="star star-position2">1</div>
-    <div class="star star-position3">0</div>
-    <div class="star star-position4">1</div>
-    <div class="star star-position5">0</div>
-    <div class="star star-position6">1</div>
-    <div class="star star-position7">0</div>
-    <div class="star star-position8">1</div>
-    <div class="star star-position9">0</div>
-    <div class="star star-position10">1</div>
-    <div class="star star-position11">0</div>
-  </div>
-  <div class="box-of-star2">
-    <div class="star star-position1">0</div>
-    <div class="star star-position2">1</div>
-    <div class="star star-position3">0</div>
-    <div class="star star-position4">1</div>
-    <div class="star star-position5">0</div>
-    <div class="star star-position6">1</div>
-    <div class="star star-position7">0</div>
-    <div class="star star-position8">1</div>
-    <div class="star star-position9">0</div>
-  </div>
-  <div class="box-of-star3">
-    <div class="star star-position1">0</div>
-    <div class="star star-position2">1</div>
-    <div class="star star-position3">0</div>
-    <div class="star star-position4">1</div>
-    <div class="star star-position5">0</div>
-    <div class="star star-position6">1</div>
-    <div class="star star-position7">0</div>
-    <div class="star star-position8">1</div>
-    <div class="star star-position9">0</div>
-  </div>
-  <div class="box-of-star4">
-    <div class="star star-position1">0</div>
-    <div class="star star-position2">1</div>
-    <div class="star star-position3">0</div>
-    <div class="star star-position4">1</div>
-    <div class="star star-position5">0</div>
-    <div class="star star-position6">1</div>
-    <div class="star star-position7">0</div>
-    <div class="star star-position8">1</div>
-    <div class="star star-position9">0</div>
-  </div>
-  <div data-js="astro" class="astronaut">
-    <div class="head"></div>
-    <div class="arm arm-left"></div>
-    <div class="arm arm-right"></div>
-    <div class="body">
-      <div class="panel"></div>
-    </div>
-    <div class="leg leg-left"></div>
-    <div class="leg leg-right"></div>
-    <div class="schoolbag"></div>
-  </div>
-
-  <!-- Scroll to top -->
-  <button id="scroll-to-top" title="Scroll to top">
-    <ion-icon name="arrow-up-outline"></ion-icon>
-  </button>
-
-
-
-
-  <footer>
-        <p class="copy">
-          Built with &#x2661; by Jett Kiker
-        </p>
+  <footer class="foot">
+    <p>Built with &#x2661; by Jett Kiker</p>
+    <p><a href="https://www.linkedin.com/in/jett-kiker">LinkedIn</a> <a href="https://github.com/jettwk">GitHub</a> <a href="https://replit.com/@j3ttkik3r">Replit</a> <a href="#top">Back to top</a></p>
   </footer>
 
-
-
-
-
-    <script type="module" src="script.js"></script>
-    <!-- Ion icons scripts -->
-    <script
-      type="module"
-      src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"
-    ></script>
-    <script
-      nomodule
-      src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"
-    ></script>
+  <script src="script.js"></script>
+  <script src="game.js"></script>
 </body>
+
 </html>

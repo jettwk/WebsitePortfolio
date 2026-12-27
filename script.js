@@ -1,110 +1,66 @@
+document.documentElement.classList.add('js');
 
-// scroll to top functionality
-const scrollUp = document.querySelector("#scroll-to-top");
+// Mobile menu
+const burger = document.getElementById('burger-menu');
+const links = document.getElementById('nav-links');
 
-scrollUp.addEventListener("click", () => {
-  window.scrollTo({
-    top: 0,
-    left: 0,
-    behavior: "smooth",
-  });
-});
-
-window.addEventListener("scroll", () => {
-  console.log("scrolling", window.scrollY);
-  if (window.scrollY > 100) { 
-    console.log("add show class");
-    scrollUp.classList.add("show");
-  } else {
-    console.log("reomve show class");
-    scrollUp.classList.remove("show");
-  }
-});
-
-
-// Nav hamburger selections
-const burger  = document.querySelector("#burger-menu");
-const ul = document.querySelector("nav ul");
-const nav = document.querySelector("nav");
-
-burger.addEventListener( "click", () => {
-  ul.classList.toggle("show");
-});
-
-// Close hamburger menu when a link is clicked
-
-// Select nav links
-const navLink = document.querySelectorAll(".nav-link");
-
-navLink.forEach((link) =>
-  link.addEventListener("click", () => {
-    ul.classList.remove("show");
-  })
-);
-
-// Add event listeners on skill cards to add class for flipping on back
-document.querySelectorAll('.skill-card').forEach(card => {
-  card.addEventListener('mousemove', () => {
-    card.classList.add('flip');
-    setTimeout(() => {
-      card.classList.remove('flip');
-    }, 1500); // flip back after 1.5 secs
-  })
-})
-
-
-
-// typing script
-const typingElement = document.getElementById('typing');
-const phrases = ['a software engineer.', 'a powerful programmer.', 'a web developer.', 'a game developer.','a freelancer.', 'an entrepreneur.','always learning.','Jett Kiker.'];;
-let phraseIndex = 0;
-let letterIndex = 0;
-let currentPhrase = [];
-let isDeleting = false;
-let typingSpeed = 200;
-
-function type() {
-  if (isDeleting && letterIndex > 0) {
-    currentPhrase.pop();
-    letterIndex--;
-    typingSpeed = 200;
-  } else {
-    isDeleting = false;
-    typingSpeed = 1000;
-  }
-  if (!isDeleting && letterIndex === phrases[phraseIndex].length) {
-    typingSpeed = 2000; // Pause at the end of the phrase
-    isDeleting = true;
-  }
-  if (!isDeleting && letterIndex < phrases[phraseIndex].length) {
-    currentPhrase.push(phrases[phraseIndex].charAt(letterIndex));
-    letterIndex++;
-    typingSpeed = 200;
-  }
-  
-  typingElement.textContent = currentPhrase.join('');
-  
-  if (isDeleting && letterIndex === 0) {
-    currentPhrase = [];
-    phraseIndex = (phraseIndex + 1) % phrases.length;
-    typingSpeed = 200;
-  }
-  setTimeout(type, typingSpeed);
-}
-window.addEventListener('load', type);
-
-// certification button
-document.getElementById('certifications-btn').addEventListener('click',() => {
-  window.location.href = 'certs.html';
-})
-
-// CERTIFICATION PAGE
-function openPDF(url) {
-  window.open(url, '_blank');
+function setMenu(open) {
+  links.classList.toggle('show', open);
+  burger.setAttribute('aria-expanded', open);
+  burger.textContent = open ? 'Close' : 'Menu';
 }
 
-function openModal(imageUrl) {
-  // Use the modal logic here
-  document.getElementById('certImg').src = imageUrl;
-  document.getElementById('certModal').style.display = 'block';
+burger.addEventListener('click', () => setMenu(!links.classList.contains('show')));
+links.addEventListener('click', () => setMenu(false));
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') setMenu(false);
+});
+
+// Typing animation. It starts with the first phrase already written in the page.
+const typing = document.getElementById('typing');
+const phrases = [
+  'a document layout specialist.',
+  'a problem solver.',
+  'a web developer.',
+  'a lifelong gamer.',
+  'an entrepreneur.',
+  'always learning.',
+];
+
+if (typing && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  let phrase = 0;
+  let length = phrases[0].length;
+  let deleting = true;
+
+  const type = () => {
+    length += deleting ? -1 : 1;
+    typing.textContent = phrases[phrase].slice(0, length);
+    let wait = deleting ? 28 : 65;
+    if (!deleting && length === phrases[phrase].length) {
+      deleting = true;
+      wait = 2600;
+    } else if (deleting && length === 0) {
+      deleting = false;
+      phrase = (phrase + 1) % phrases.length;
+      wait = 250;
+    }
+    setTimeout(type, wait);
+  };
+  setTimeout(type, 4000);
+}
+
+// Skill patches: show the text of the chosen patch in the panel
+const readout = document.getElementById('readout');
+
+if (readout) {
+  const patches = document.querySelectorAll('.patch');
+  const show = (patch) => {
+    patches.forEach((p) => p.setAttribute('aria-pressed', p === patch));
+    readout.querySelector('h3').textContent = patch.dataset.title;
+    readout.querySelector('p').textContent = patch.nextElementSibling.textContent;
+  };
+  patches.forEach((patch) => patch.addEventListener('click', () => show(patch)));
+  show(patches[0]);
+  readout.hidden = false;
+  document.querySelector('.hint').hidden = false;
 }
