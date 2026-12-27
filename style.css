@@ -710,10 +710,6 @@ li > .patch[aria-pressed="true"] i {
   border-radius: 11px;
 }
 
-.cards li:nth-child(2) img {
-  object-position: 82% 50%;
-}
-
 .cards b {
   margin: 14px 6px 2px;
   font: 1.4rem/1.1 var(--display);
