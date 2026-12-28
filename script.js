@@ -64,3 +64,43 @@ if (readout) {
   readout.hidden = false;
   document.querySelector('.hint').hidden = false;
 }
+
+// Days counters on the Career page
+function dayNumber(text) {
+  // Months without a day are counted from the middle of the month
+  const [year, month, day = 15] = text.split('-').map(Number);
+  return Date.UTC(year, month - 1, day) / 86400000;
+}
+
+function showDays(el) {
+  const { start, end } = el.dataset;
+  const now = new Date();
+  const last = end ? dayNumber(end) : Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86400000;
+  const exact = [start, end].every((d) => !d || d.length === 10);
+  let days = last - dayNumber(start) + 1;
+  if (!exact) days = Math.round(days / 10) * 10;
+
+  const label = `${exact ? '' : 'About '}${days.toLocaleString('en-US')} days${end ? ' on the job' : ' and counting'}`;
+  if (el.getAttribute('aria-label') === label) return;
+  el.setAttribute('role', 'img');
+  el.setAttribute('aria-label', label);
+  el.classList.toggle('live', !end);
+
+  const part = (tag, text) => {
+    const node = document.createElement(tag);
+    node.textContent = text;
+    return node;
+  };
+  const digits = document.createElement('span');
+  digits.className = 'digits';
+  digits.append(...[...String(days)].map((d) => part('b', d)));
+  el.replaceChildren(...(exact ? [] : [part('span', 'About')]), digits, part('span', end ? 'days on the job' : 'days and counting'));
+  el.hidden = false;
+}
+
+const counters = document.querySelectorAll('.days');
+if (counters.length) {
+  const refresh = () => counters.forEach(showDays);
+  refresh();
+  setInterval(refresh, 60000); // rolls over at midnight if the page is left open
+}
